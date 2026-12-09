@@ -2,6 +2,16 @@
 
 **SheetSnap** is a 100% offline Android document-to-spreadsheet scanner built with Kotlin and Jetpack Compose. It captures or imports photos of printed or structured tables, detects table grids and cell boundaries using OpenCV, extracts text on-device via ML Kit and Tesseract OCR (English & Tamil), lets you inspect and edit the resulting multi-sheet workbooks, and exports to genuine `.xlsx`, `.csv`, and `.pdf` files.
 
+[![Download APK](https://img.shields.io/github/v/release/t2toni/SheetSnap?label=Download%20APK&color=107C41&style=for-the-badge)](https://github.com/t2toni/SheetSnap/releases/latest)
+
+---
+
+## Download
+
+- **Latest Android APK (v1.0.0):** [Download SheetSnap-v1.0.0.apk](https://github.com/t2toni/SheetSnap/releases/download/v1.0.0/SheetSnap-v1.0.0.apk)
+- Or browse all releases on the [GitHub Releases page](https://github.com/t2toni/SheetSnap/releases).
+- **Requirements:** Android 8.0+ (API 26 or higher). Enable *"Install unknown apps"* if sideloading directly on your device.
+
 ---
 
 ## Features
