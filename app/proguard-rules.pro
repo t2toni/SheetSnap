@@ -1,0 +1,10 @@
+-keep class org.apache.poi.** { *; }
+-keep class org.apache.xmlbeans.** { *; }
+-keep class com.fasterxml.aalto.** { *; }
+-keep class javax.xml.stream.** { *; }
+-dontwarn org.apache.poi.**
+-dontwarn org.apache.xmlbeans.**
+-dontwarn java.awt.**
+-dontwarn javax.imageio.**
+-keep class org.opencv.** { *; }
+-keep class com.googlecode.tesseract.** { *; }
