@@ -137,8 +137,10 @@
 
 ## Screenshots
 
-> Add app screenshots under `docs/screenshots/` and update the links below to showcase the workflow:
+| Home & Scan | Spreadsheet Editor | Smart Commands |
+| :---: | :---: | :---: |
+| ![Home & Scan](docs/screenshots/01_home.png) | ![Spreadsheet Editor](docs/screenshots/02_editor.png) | ![Smart Commands](docs/screenshots/03_smart_commands.png) |
 
-| Home & Scan | Table Review | Spreadsheet Editor | Export Options |
-| --- | --- | --- | --- |
-| *Home screen screenshot* | *Review overlay screenshot* | *Editor grid screenshot* | *Export screen screenshot* |
+| Export Options | Offline OCR & Settings |
+| :---: | :---: |
+| ![Export Options](docs/screenshots/04_export.png) | ![Offline OCR & Settings](docs/screenshots/05_settings.png) |
