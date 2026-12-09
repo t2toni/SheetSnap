@@ -91,7 +91,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/aswin18antony-code/SheetSnap.git
+   git clone https://github.com/t2toni/SheetSnap.git
    cd SheetSnap
    ```
 
